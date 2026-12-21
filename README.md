@@ -1,0 +1,25 @@
+# SGG Plugins
+
+Sea GameGuardian 的读写插件接口、内核插件 Demo 和在线目录。SGG 设置中的“插件”读取方式与内置 FS 共用同一实例接口；下载不会自动启用或加载 KPM。
+
+## 使用
+
+1. 在 SGG 的“插件”页刷新在线目录，安装 FastScan 内核插件。
+2. 设备需为 ARM64，已具备 Root 并加载兼容的 FastScan KPM；KPM 请从 [FastScan 发布页](https://github.com/AYssu/fast-scan/releases) 获取。
+3. 停止悬浮服务，在“设置 → 读写方式”或插件卡片选择普通、Safe、Fast 后启用。
+4. SGG 检查库并按原流程重启，成功后生效；失败保留原配置，不自动回退其他读写方式。
+
+本仓库只提供用户空间读写插件，不修改、加载或卸载设备内核模块。三种方式不保证速度差异或支持所有机型。
+
+## 目录
+
+- `include/memory_reader.h`：插件 ABI v1，保持 SGG / FS 现有 C++ 虚表顺序。
+- `kernel/src/kernel_reader.cpp`：内核 Demo，普通/Safe/Fast 编译为三个 SO。
+- `kernel/vendor/`：FastScan 公开客户端接口头，保留原 SPDX。
+- `catalog/index.json`：在线目录，只包含元数据、下载地址、文件大小和 SHA-256。
+- `docs/PLUGIN.md`：接口、生命周期与接入说明。
+- `docs/CATALOG.md`：在线源与贡献方式。
+
+设置 `ANDROID_NDK_HOME` 后运行 `bash scripts/build.sh`，生成 ARM64 SO 和清单。最低 Android API 23，16 KiB ELF 页对齐，不依赖外部 libc++_shared.so。发布包位于 GitHub Release `kernel-v1.0.0`。
+
+后续插件先提交 Pull Request，经人工核对源码、ABI、架构、依赖、产物摘要及文档后进入清单。目录维护和 SGG 应用源码独立。
