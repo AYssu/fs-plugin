@@ -77,8 +77,8 @@
     },
     {
       "id": "libnb9-reader",
-      "name": "RT Hook hookioctl",
-      "summary": "RT Hook 配套内核读写动态库，适用于兼容设备。安装后可在插件设置中应用。",
+      "name": "RT Hook",
+      "summary": "RT Hook 最新内核读写版本，采用 hookioctl，推荐使用此版本。需先加载兼容的 RT Hook 驱动。",
       "author": "AYssu",
       "version": "1.0.0",
       "versionCode": 1,
