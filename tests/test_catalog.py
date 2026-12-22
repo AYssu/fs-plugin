@@ -15,7 +15,7 @@ class CatalogTests(unittest.TestCase):
    if file.exists():
     b=file.read_bytes();self.assertEqual(len(b),a['size']);self.assertEqual(hashlib.sha256(b).hexdigest(),a['sha256']);self.assertEqual(b[:6],b'\x7fELF\x02\x01');self.assertEqual(int.from_bytes(b[18:20],'little'),183)
   rt=next(x for x in data['plugins'] if x['id']=='rt-hook');self.assertTrue(rt['saveOnly']);self.assertEqual(rt['fileName'],'RThook.zip')
-  a=rt['variants'][0]['artifacts']['arm64-v8a'];self.assertEqual(a['size'],16163226);self.assertRegex(a['sha256'],'^[0-9a-f]{64}$');self.assertTrue((ROOT/'dist/RThook.zip').is_file())
+  a=rt['variants'][0]['artifacts']['arm64-v8a'];self.assertEqual(a['size'],5223864);self.assertRegex(a['sha256'],'^[0-9a-f]{64}$');self.assertTrue((ROOT/'dist/RThook.zip').is_file())
  def test_no_extra_executable_types(self):
   text=(ROOT/'catalog/index.json').read_text()
   for forbidden in ['.dex','.apk','.lua','command','postinstall']:self.assertNotIn(forbidden,text)
