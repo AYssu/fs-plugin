@@ -11,3 +11,7 @@ Demo 使用 FastScan 公开 prctl 客户端，init 先握手确认 KPM 可用，
 SO 使用 NDK 编译为 64 位 Android ELF，`-fno-rtti -fno-exceptions -static-libstdc++`；导出的 factory 必须可通过 dlsym 找到。不要在构造函数中发起网络、加载其他代码或创建长期后台线程。插件拥有 Root 进程权限，只安装可信来源。
 
 SGG 下载后校验大小、SHA-256 与 ELF 架构，保存在应用私有版本目录；启用时在独立 Root 子进程检查 factory，不在 UI 进程 dlopen；修改读写方式复用现有配置、重启确认和失败回滚。已有外部 SO 绝对路径配置继续兼容，原配置文件中的 kernel 为内部兼容标识，页面显示“插件”。
+
+## 仅保存文件的插件
+
+目录可将插件标记为 `saveOnly: true`，用于 RT Hook 这类需要用户按设备内核说明手动安装的驱动包。此类插件只允许 SGG 下载、校验并通过系统文件选择器保存，不进入读写插件目录，不参与“应用插件”、KPM 一键安装或自动卸载。
