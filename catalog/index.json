@@ -50,8 +50,8 @@
     },
     {
       "id": "rt-hook",
-      "name": "RT Hook",
-      "summary": "RT Hook 普通版内核读写。安装后可在插件设置中保存配套 ZIP，按设备内核说明手动安装。",
+      "name": "RT Hook Pro",
+      "summary": "RT Hook Pro 普通版内核读写。安装后可在插件设置中保存配套 ZIP，按设备内核说明手动安装。",
       "author": "AYssu",
       "version": "1.0.0",
       "versionCode": 3,
