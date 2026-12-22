@@ -148,6 +148,178 @@
           "size": 9542201
         }
       }
+    },
+    {
+      "id": "kairos-reader",
+      "name": "Kairos",
+      "summary": "Kairos 内核读写。插件设置中可保存配套驱动 ZIP，需先加载匹配驱动。",
+      "author": "AYssu",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "api": 1,
+      "minAppCode": 5349,
+      "requires": "ARM64 · Root · 需先加载匹配驱动",
+      "homepage": "https://github.com/AYssu/fs-plugin",
+      "variants": [
+        {
+          "id": "reader",
+          "name": "内核",
+          "artifacts": {
+            "arm64-v8a": {
+              "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Kairos-1.0.0.zip",
+              "sha256": "387ba5107d1e55fdd3565a82fa33bb2141d817c7f65af7d092a6a4fedfd03901",
+              "size": 231048,
+              "fileName": "libkairos.so"
+            }
+          }
+        }
+      ],
+      "driver": {
+        "fileName": "Kairos-Driver.zip",
+        "artifacts": {
+          "arm64-v8a": {
+            "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Kairos-1.0.0.zip",
+            "sha256": "8b4f32ae72526d5664b4e13e8299273235855a34b48d654ace86dad95f176098",
+            "size": 5695210
+          }
+        }
+      },
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Kairos-1.0.0.zip",
+          "sha256": "2dc93bc1330ea4c1f7dc7325598dded30450df6ed8feba7737fc8a80784f2f75",
+          "size": 5775549
+        }
+      }
+    },
+    {
+      "id": "dit-reader",
+      "name": "dit",
+      "summary": "支持 ditPro KPM 与 dits KO 两种驱动连接。插件设置中可保存配套驱动 ZIP。",
+      "author": "AYssu",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "api": 1,
+      "minAppCode": 5349,
+      "requires": "ARM64 · Root · 需先加载匹配驱动",
+      "homepage": "https://github.com/AYssu/fs-plugin",
+      "variants": [
+        {
+          "id": "reader",
+          "name": "内核",
+          "artifacts": {
+            "arm64-v8a": {
+              "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/dit-1.0.0.zip",
+              "sha256": "0b89a70c954fd8b8086b18d293d2052a1b83ab651cf24ae3ee9d57d940f29b38",
+              "size": 226520,
+              "fileName": "libdit.so"
+            }
+          }
+        }
+      ],
+      "driver": {
+        "fileName": "dit驱动(138).zip",
+        "artifacts": {
+          "arm64-v8a": {
+            "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/dit-1.0.0.zip",
+            "sha256": "e1369886ac6d625c0631ac7a4b5183963aa69042f04f5d4d59744b5639a5e062",
+            "size": 2836871
+          }
+        }
+      },
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/dit-1.0.0.zip",
+          "sha256": "d594ef2ff8c6164b8634804f4866569a398dd4165d6e62d1442a150a24560d5b",
+          "size": 2913433
+        }
+      }
+    },
+    {
+      "id": "twt-reader",
+      "name": "TwT",
+      "summary": "TwT 内核读写。插件设置中可保存配套 1.57 加载器 ZIP，需先加载匹配驱动。",
+      "author": "AYssu",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "api": 1,
+      "minAppCode": 5349,
+      "requires": "ARM64 · Root · 需先加载匹配驱动",
+      "homepage": "https://github.com/AYssu/fs-plugin",
+      "variants": [
+        {
+          "id": "reader",
+          "name": "内核",
+          "artifacts": {
+            "arm64-v8a": {
+              "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/TwT-1.0.0.zip",
+              "sha256": "b8f1d20d8cbd820d45b3f4f734433fd0fa63944b0fa55da7690fb4fb34c677e1",
+              "size": 227360,
+              "fileName": "libtwt.so"
+            }
+          }
+        }
+      ],
+      "driver": {
+        "fileName": "TwT-Driver.zip",
+        "artifacts": {
+          "arm64-v8a": {
+            "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/TwT-1.0.0.zip",
+            "sha256": "3d0bc271f79bb2efc9595f5648fec0e1ee1120eeaaa31069e3c7cf7e657cac9e",
+            "size": 12349070
+          }
+        }
+      },
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/TwT-1.0.0.zip",
+          "sha256": "fb7c3c5185405bc73756d5bc177a09d181e941e81c73f047a9a81efcbfaf5077",
+          "size": 12429608
+        }
+      }
+    },
+    {
+      "id": "paradise-reader",
+      "name": "Paradise",
+      "summary": "Paradise 内核读写。插件设置中可保存配套加载器 ZIP，需先加载匹配驱动。",
+      "author": "AYssu",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "api": 1,
+      "minAppCode": 5349,
+      "requires": "ARM64 · Root · 需先加载匹配驱动",
+      "homepage": "https://github.com/AYssu/fs-plugin",
+      "variants": [
+        {
+          "id": "reader",
+          "name": "内核",
+          "artifacts": {
+            "arm64-v8a": {
+              "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Paradise-1.0.0.zip",
+              "sha256": "e458d8221258ed1a475237e5462a5547dee7bd1385439069b545174af244e98d",
+              "size": 230848,
+              "fileName": "libparadise.so"
+            }
+          }
+        }
+      ],
+      "driver": {
+        "fileName": "Paradise-Driver.zip",
+        "artifacts": {
+          "arm64-v8a": {
+            "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Paradise-1.0.0.zip",
+            "sha256": "dbcfed07f4ded6831b8b07602754b43f11d99f0516a72aa251ae4ed8d1316fda",
+            "size": 2217542
+          }
+        }
+      },
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Paradise-1.0.0.zip",
+          "sha256": "45a90515bc938768c744215a4f205ae9fba6aadc7ab7805e7a9516e3cce79c1f",
+          "size": 2199054
+        }
+      }
     }
   ]
 }

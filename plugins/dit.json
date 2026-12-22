@@ -1,0 +1,18 @@
+{
+  "id": "dit-reader",
+  "name": "dit",
+  "version": "1.0.0",
+  "summary": "支持 ditPro KPM / dits KO。请按设备内核选择配套驱动；插件设置中可保存原始驱动 ZIP。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/libdit.so",
+      "sha256": "0b89a70c954fd8b8086b18d293d2052a1b83ab651cf24ae3ee9d57d940f29b38"
+    }
+  ],
+  "driver": {
+    "file": "driver/dit驱动(138).zip",
+    "sha256": "e1369886ac6d625c0631ac7a4b5183963aa69042f04f5d4d59744b5639a5e062"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "paradise-reader",
+  "name": "Paradise",
+  "version": "1.0.0",
+  "summary": "需要先加载兼容 Paradise 驱动。在插件设置中保存配套加载器 ZIP；软件不会自动执行加载器。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/libparadise.so",
+      "sha256": "e458d8221258ed1a475237e5462a5547dee7bd1385439069b545174af244e98d"
+    }
+  ],
+  "driver": {
+    "file": "driver/Paradise-Driver.zip",
+    "sha256": "dbcfed07f4ded6831b8b07602754b43f11d99f0516a72aa251ae4ed8d1316fda"
+  }
+}

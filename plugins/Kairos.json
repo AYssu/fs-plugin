@@ -1,0 +1,18 @@
+{
+  "id": "kairos-reader",
+  "name": "Kairos",
+  "version": "1.0.0",
+  "summary": "需要先加载兼容 Kairos 驱动。在插件设置中保存配套驱动 ZIP；软件不会自动执行加载器。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/libkairos.so",
+      "sha256": "387ba5107d1e55fdd3565a82fa33bb2141d817c7f65af7d092a6a4fedfd03901"
+    }
+  ],
+  "driver": {
+    "file": "driver/Kairos-Driver.zip",
+    "sha256": "8b4f32ae72526d5664b4e13e8299273235855a34b48d654ace86dad95f176098"
+  }
+}

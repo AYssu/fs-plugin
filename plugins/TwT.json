@@ -1,0 +1,18 @@
+{
+  "id": "twt-reader",
+  "name": "TwT",
+  "version": "1.0.0",
+  "summary": "需要先加载兼容 TwT 驱动。在插件设置中保存配套 1.57 加载器 ZIP；软件不会自动执行加载器。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/libtwt.so",
+      "sha256": "b8f1d20d8cbd820d45b3f4f734433fd0fa63944b0fa55da7690fb4fb34c677e1"
+    }
+  ],
+  "driver": {
+    "file": "driver/TwT-Driver.zip",
+    "sha256": "3d0bc271f79bb2efc9595f5648fec0e1ee1120eeaaa31069e3c7cf7e657cac9e"
+  }
+}
