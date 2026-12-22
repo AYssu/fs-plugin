@@ -69,7 +69,7 @@
             "arm64-v8a": {
               "url": "https://github.com/AYssu/sgg-plugins/releases/download/rthook-v1.0.0/RThook.zip",
               "sha256": "c50a2b883b4e861810b538f661be47e224dfdc5e4b689a07edf5e3367a786348",
-              "size": 16163226
+              "size": 5223864
             }
           }
         }
