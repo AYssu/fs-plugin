@@ -16,7 +16,7 @@ Sea GameGuardian 的读写插件接口、内核插件 Demo 和在线目录。SGG
 | 插件 | 操作 | 条件 |
 | --- | --- | --- |
 | FastScan 内核 | 安装后选择普通 / Safe / Fast 并应用 | 需兼容 FastScan KPM |
-| RT Hook hookioctl | 安装 `libnb9.so` 后应用 | 需兼容 RT Hook 驱动 |
+| RT Hook hookioctl | 安装 `libnb9.so` 后应用，读取方式为“内核” | 需兼容 RT Hook 驱动 |
 | RT Hook 1.2 | 保存原始 ZIP 文件 | 根据设备内核手动选择安装，不调用 KPM 安装 |
 
 `libnb9.so` 和 RT Hook 1.2 为维护者提供的原始产物，未改写二进制；目录记录实际文件大小和 SHA-256。兼容性以设备测试为准。
