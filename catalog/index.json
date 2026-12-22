@@ -46,7 +46,24 @@
             }
           }
         }
-      ]
+      ],
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22/FastScan-KPM-1.0.0.zip",
+          "sha256": "a0820e1601b3737e408c8d2c110215fc6d77479b72ff560da0fb0a567fd9fc81",
+          "size": 328603
+        }
+      },
+      "driver": {
+        "fileName": "FastScan-5.0.211650.kpm",
+        "artifacts": {
+          "arm64-v8a": {
+            "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22/FastScan-KPM-1.0.0.zip",
+            "size": 403872,
+            "sha256": "537b426fa1f4cf4ea1ea8620eee652a58a7caa8d9d39cb3ff06c30e36e31a7a9"
+          }
+        }
+      }
     },
     {
       "id": "rt-hook",
@@ -80,6 +97,13 @@
             "sha256": "c50a2b883b4e861810b538f661be47e224dfdc5e4b689a07edf5e3367a786348",
             "size": 5223864
           }
+        }
+      },
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22/RT-Hook-Pro-1.0.0.zip",
+          "sha256": "177c1aa99c554c62bc1bfe9f8bb2287fc49a31b372a02d604c457d0d577af4ae",
+          "size": 5426974
         }
       }
     },
@@ -115,6 +139,13 @@
             "sha256": "e3a20601afd4a0ea223f5195b9707c0fb6f7da727100d574632fa4d2d04c9b24",
             "size": 9575304
           }
+        }
+      },
+      "packages": {
+        "arm64-v8a": {
+          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22/RT-Hook-1.0.0.zip",
+          "sha256": "f1b735c74330e4256f5e82f51dbdbd3b1f7d7fe43893f3d808dda48cf0c3f9d4",
+          "size": 9542201
         }
       }
     }

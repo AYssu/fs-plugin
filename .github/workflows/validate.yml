@@ -16,6 +16,9 @@ jobs:
           root=Path('.')
           catalog=json.loads((root/'catalog/index.json').read_text())
           assert len(catalog['plugins'])==3
+          for plugin in catalog['plugins']:
+           artifact=plugin['packages']['arm64-v8a']; name=artifact['url'].rsplit('/',1)[1]; data=(root/'packages'/name).read_bytes()
+           assert len(data)==artifact['size'] and hashlib.sha256(data).hexdigest()==artifact['sha256']
           expected={'fastscan-kernel','rt-hook','libnb9-reader'}
           seen=set()
           for line in (root/'packages/SHA256SUMS').read_text().splitlines():
