@@ -1,3 +1,9 @@
 dist/
 build/
 __pycache__/
+# Development material is retained locally; this repository distributes finished plugins.
+include/
+kernel/
+scripts/
+tests/
+docs/

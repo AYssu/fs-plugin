@@ -1,0 +1,18 @@
+{
+  "id": "libnb9-reader",
+  "name": "RT Hook",
+  "version": "1.0.0",
+  "summary": "最新版，采用 hookioctl，推荐使用。在插件设置中保存配套 1.2 驱动 ZIP。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/libnb9.so",
+      "sha256": "6ffe04972e38a594015a42b6c3c1ff97e94de2b91acbf60e3cb858099eb0b578"
+    }
+  ],
+  "driver": {
+    "file": "driver/RT-hook_hook1.2优化兼容.zip",
+    "sha256": "e3a20601afd4a0ea223f5195b9707c0fb6f7da727100d574632fa4d2d04c9b24"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fastscan-kernel",
+  "name": "FastScan KPM",
+  "version": "1.0.0",
+  "summary": "设备需要 Root 并加载兼容 KPM。提供普通、Safe、Fast 三种读写方式。",
+  "variants": [
+    {
+      "id": "standard",
+      "name": "普通",
+      "file": "lib/arm64-v8a/libfscan_standard.so",
+      "sha256": "f65bfbd206c6bcde63f75f8619d988a73b8044ff4d33e9c8c61e13a56541567d"
+    },
+    {
+      "id": "safe",
+      "name": "Safe",
+      "file": "lib/arm64-v8a/libfscan_safe.so",
+      "sha256": "023ec6207e29ac0ea0842d296bc56f77cf6a17960d476d5f9c2d7610f5c42b44"
+    },
+    {
+      "id": "fast",
+      "name": "Fast",
+      "file": "lib/arm64-v8a/libfscan_fast.so",
+      "sha256": "cbd62f41dfc811ae32c27a00d54c056e76660801cb68a934819d779ecee473c2"
+    }
+  ],
+  "driver": {
+    "file": "driver/FastScan-5.0.211650.kpm",
+    "sha256": "537b426fa1f4cf4ea1ea8620eee652a58a7caa8d9d39cb3ff06c30e36e31a7a9"
+  }
+}

@@ -1,10 +1,33 @@
-name: Validate plugin catalogue
+name: Validate finished plugins
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  catalogue:
+  finished-packages:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest discover -s tests -v
+      - name: Verify packages and checksums
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile
+          root=Path('.')
+          catalog=json.loads((root/'catalog/index.json').read_text())
+          assert len(catalog['plugins'])==3
+          expected={'fastscan-kernel','rt-hook','libnb9-reader'}
+          seen=set()
+          for line in (root/'packages/SHA256SUMS').read_text().splitlines():
+           digest,name=line.split('  ',1);p=root/'packages'/name
+           assert hashlib.sha256(p.read_bytes()).hexdigest()==digest
+           with zipfile.ZipFile(p) as z:
+            assert z.testzip() is None
+            m=json.loads(z.read('plugin.json'));assert m['id'] in expected;seen.add(m['id'])
+            for part in m['variants']+[m['driver']]:
+             file=part['file'];assert not file.startswith('/') and '..' not in Path(file).parts
+             assert hashlib.sha256(z.read(file)).hexdigest()==part['sha256']
+            assert not any(Path(n).suffix in {'.cpp','.h','.java','.kt','.py'} for n in z.namelist())
+          assert seen==expected
+          print('PASS 3 finished plugin packages, manifests and exact reader/driver checksums')
+          PY

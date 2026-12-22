@@ -1,0 +1,18 @@
+{
+  "id": "rt-hook",
+  "name": "RT Hook Pro",
+  "version": "1.0.0",
+  "summary": "普通版。软件内安装插件后，在设置中保存 RThook.zip，按设备内核手动安装。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/librthookpro.so",
+      "sha256": "c0d4fc2757a93dd20344ee68630910e7ad0d7cea526683fba65abe2b6b86a53e"
+    }
+  ],
+  "driver": {
+    "file": "driver/RThook.zip",
+    "sha256": "c50a2b883b4e861810b538f661be47e224dfdc5e4b689a07edf5e3367a786348"
+  }
+}
