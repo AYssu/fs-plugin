@@ -16,7 +16,7 @@ class CatalogTests(unittest.TestCase):
     b=file.read_bytes();self.assertEqual(len(b),a['size']);self.assertEqual(hashlib.sha256(b).hexdigest(),a['sha256']);self.assertEqual(b[:6],b'\x7fELF\x02\x01');self.assertEqual(int.from_bytes(b[18:20],'little'),183)
   rt=next(x for x in data['plugins'] if x['id']=='rt-hook');self.assertTrue(rt['saveOnly']);self.assertEqual(rt['fileName'],'RT-hook_hook1.2优化兼容.zip')
   a=rt['variants'][0]['artifacts']['arm64-v8a'];self.assertEqual(a['size'],9575304);self.assertRegex(a['sha256'],'^[0-9a-f]{64}$');self.assertTrue((ROOT/'dist/RT-hook-hook1.2-compatible.zip').is_file());blob=(ROOT/'dist/RT-hook-hook1.2-compatible.zip').read_bytes();self.assertEqual(len(blob),a['size']);self.assertEqual(hashlib.sha256(blob).hexdigest(),a['sha256'])
-  nb=next(x for x in data['plugins'] if x['id']=='libnb9-reader');self.assertFalse(nb.get('saveOnly',False));a=nb['variants'][0]['artifacts']['arm64-v8a'];self.assertEqual(a['size'],255056);self.assertEqual(hashlib.sha256((ROOT/'dist/libnb9.so').read_bytes()).hexdigest(),a['sha256'])
+  nb=next(x for x in data['plugins'] if x['id']=='libnb9-reader');self.assertEqual(nb['name'],'RT Hook hookioctl');self.assertEqual(nb['variants'][0]['name'],'hookioctl');self.assertFalse(nb.get('saveOnly',False));a=nb['variants'][0]['artifacts']['arm64-v8a'];self.assertEqual(a['size'],255056);self.assertEqual(hashlib.sha256((ROOT/'dist/libnb9.so').read_bytes()).hexdigest(),a['sha256'])
  def test_no_extra_executable_types(self):
   text=(ROOT/'catalog/index.json').read_text()
   for forbidden in ['.dex','.apk','.lua','command','postinstall']:self.assertNotIn(forbidden,text)
