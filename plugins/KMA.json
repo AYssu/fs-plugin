@@ -1,8 +1,8 @@
 {
   "id": "kma-reader",
-  "name": "KMA",
+  "name": "kma 内核模块",
   "version": "1.0.0",
-  "summary": "仅适配 KMA 6.12.619、ARM64 和 4 KiB 页。安装后在插件设置中保存配套驱动 ZIP，加载兼容 KPM 后应用插件。提供内核读写，不提供 Safe、Fast，不自动回退。",
+  "summary": "内核 KPM 模块，情怀对接。KMA 版本：6.12.619。",
   "variants": [
     {
       "id": "reader",

@@ -1,6 +1,6 @@
 {
   "id": "fastscan-kernel",
-  "name": "FastScan KPM",
+  "name": "fastscan 内核模块",
   "version": "1.0.0",
   "summary": "FastScan KPM 模块。最低支持 KernelPatch 0.13.3，设备需 Root 并加载兼容 KPM。提供普通、Safe、Fast 三种读写方式。",
   "variants": [
