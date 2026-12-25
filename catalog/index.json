@@ -3,7 +3,7 @@
   "plugins": [
     {
       "id": "fastscan-kernel",
-      "name": "fastscan 内核模块",
+      "name": "FastScan 内核模块",
       "summary": "FastScan KPM 模块，提供普通、Safe、Fast 内核读写方式。最低支持 KernelPatch 0.13.3。",
       "author": "AYssu",
       "version": "1.0.0",
@@ -238,7 +238,7 @@
     },
     {
       "id": "kma-reader",
-      "name": "kma 内核模块",
+      "name": "KMA 内核模块",
       "summary": "内核 KPM 模块，情怀对接。KMA 版本：6.12.619。",
       "author": "AYssu",
       "version": "1.0.0",

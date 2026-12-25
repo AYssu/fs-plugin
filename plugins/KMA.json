@@ -1,6 +1,6 @@
 {
   "id": "kma-reader",
-  "name": "kma 内核模块",
+  "name": "KMA 内核模块",
   "version": "1.0.0",
   "summary": "内核 KPM 模块，情怀对接。KMA 版本：6.12.619。",
   "variants": [
