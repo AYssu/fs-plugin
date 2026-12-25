@@ -66,48 +66,6 @@
       }
     },
     {
-      "id": "rt-hook",
-      "name": "RT Hook Pro",
-      "summary": "RT Hook Pro 普通版内核读写。安装后可在插件设置中保存配套 ZIP，按设备内核说明手动安装。",
-      "author": "AYssu",
-      "version": "1.0.0",
-      "versionCode": 3,
-      "api": 1,
-      "minAppCode": 5349,
-      "requires": "ARM64 · Root · 需匹配设备内核",
-      "homepage": "https://github.com/AYssu/fs-plugin",
-      "variants": [
-        {
-          "id": "reader",
-          "name": "内核",
-          "artifacts": {
-            "arm64-v8a": {
-              "url": "https://github.com/AYssu/fs-plugin/releases/download/rthook-v1.0.0/librthookpro.so",
-              "sha256": "c0d4fc2757a93dd20344ee68630910e7ad0d7cea526683fba65abe2b6b86a53e",
-              "size": 897160
-            }
-          }
-        }
-      ],
-      "driver": {
-        "fileName": "RThook.zip",
-        "artifacts": {
-          "arm64-v8a": {
-            "url": "https://github.com/AYssu/fs-plugin/releases/download/rthook-v1.0.0/RThook.zip",
-            "sha256": "c50a2b883b4e861810b538f661be47e224dfdc5e4b689a07edf5e3367a786348",
-            "size": 5223864
-          }
-        }
-      },
-      "packages": {
-        "arm64-v8a": {
-          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22/RT-Hook-Pro-1.0.0.zip",
-          "sha256": "177c1aa99c554c62bc1bfe9f8bb2287fc49a31b372a02d604c457d0d577af4ae",
-          "size": 5426974
-        }
-      }
-    },
-    {
       "id": "libnb9-reader",
       "name": "RT Hook",
       "summary": "RT Hook 最新内核读写版本，采用 hookioctl，推荐使用此版本。需先加载兼容的 RT Hook 驱动。",
@@ -146,49 +104,6 @@
           "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22/RT-Hook-1.0.0.zip",
           "sha256": "f1b735c74330e4256f5e82f51dbdbd3b1f7d7fe43893f3d808dda48cf0c3f9d4",
           "size": 9542201
-        }
-      }
-    },
-    {
-      "id": "kairos-reader",
-      "name": "Kairos",
-      "summary": "Kairos 内核读写。插件设置中可保存配套驱动 ZIP，需先加载匹配驱动。",
-      "author": "AYssu",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "api": 1,
-      "minAppCode": 5349,
-      "requires": "ARM64 · Root · 需先加载匹配驱动",
-      "homepage": "https://github.com/AYssu/fs-plugin",
-      "variants": [
-        {
-          "id": "reader",
-          "name": "内核",
-          "artifacts": {
-            "arm64-v8a": {
-              "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Kairos-1.0.0.zip",
-              "sha256": "387ba5107d1e55fdd3565a82fa33bb2141d817c7f65af7d092a6a4fedfd03901",
-              "size": 231048,
-              "fileName": "libkairos.so"
-            }
-          }
-        }
-      ],
-      "driver": {
-        "fileName": "Kairos-Driver.zip",
-        "artifacts": {
-          "arm64-v8a": {
-            "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Kairos-1.0.0.zip",
-            "sha256": "8b4f32ae72526d5664b4e13e8299273235855a34b48d654ace86dad95f176098",
-            "size": 5695210
-          }
-        }
-      },
-      "packages": {
-        "arm64-v8a": {
-          "url": "https://github.com/AYssu/fs-plugin/releases/download/products-2026.12.22-2/Kairos-1.0.0.zip",
-          "sha256": "2dc93bc1330ea4c1f7dc7325598dded30450df6ed8feba7737fc8a80784f2f75",
-          "size": 5775549
         }
       }
     },

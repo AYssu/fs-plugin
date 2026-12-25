@@ -7,14 +7,14 @@ FastScan / SGG 的读写插件成品分发。这里提供可使用的成品，�
 | 插件 | 读写方式 | 配套驱动 | 说明 |
 | --- | --- | --- | --- |
 | FastScan KPM | 普通 / Safe / Fast | FastScan KPM 模块 | 按设备内核安装兼容模块 |
-| RT Hook Pro | 内核 | RThook.zip | 普通版 |
 | RT Hook | 内核 | RT-hook_hook1.2优化兼容.zip | 最新版，采用 hookioctl，推荐使用 |
-| Kairos | 内核 | Kairos-Driver.zip | Kairos 配套加载器 |
 | dit | 内核 | dit驱动(138).zip | ditPro KPM / dits KO |
 | TwT | 内核 | TwT-Driver.zip | 配套 1.57 加载器 |
 | Paradise | 内核 | Paradise-Driver.zip | Paradise 配套加载器 |
 
 每套成品包都包含自己的读写 SO、配套驱动和使用说明，文件不会混用。除 FastScan KPM 外，配套驱动均只保存到本地，按设备内核说明手动安装。加载器保留原始文件，放在对应的驱动 ZIP 内；软件不会自动运行它们。
+
+在线目录已下架旧版 RT Hook Pro 和 Kairos（时光驱动）。历史成品包保留归档，已安装的插件不会自动卸载。
 
 ## 安装使用
 
@@ -29,11 +29,10 @@ FastScan / SGG 的读写插件成品分发。这里提供可使用的成品，�
 完整成品包见 [最新发布](https://github.com/AYssu/fs-plugin/releases/latest)，也可在 [packages](packages) 下载留存：
 
 - **FastScan-KPM**：三种读写 SO + KPM 模块。
-- **RT-Hook-Pro**：普通版读写 SO + RThook.zip。
 - **RT-Hook**：最新版读写 SO + 1.2 配套 ZIP。
-- **Kairos / dit / TwT / Paradise**：各自的读写 SO + 配套驱动 ZIP。
+- **dit / TwT / Paradise**：各自的读写 SO + 配套驱动 ZIP。
 
-四个新插件提供 ARM64 读写接口，不提供触摸、陀螺仪或其他驱动扩展能力。驱动是否可加载、能否读写，以设备内核和实际测试为准。
+上述插件提供 ARM64 读写接口，不提供触摸、陀螺仪或其他驱动扩展能力。驱动是否可加载、能否读写，以设备内核和实际测试为准。
 
 软件内直接在线安装；这些 ZIP 是完整成品归档，不是 Android APK。
 

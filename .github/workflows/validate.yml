@@ -15,7 +15,9 @@ jobs:
           import hashlib,json,zipfile
           root=Path('.')
           catalog=json.loads((root/'catalog/index.json').read_text())
-          assert len(catalog['plugins'])==7
+          online_expected={'fastscan-kernel','libnb9-reader','dit-reader','twt-reader','paradise-reader'}
+          online_ids=[p['id'] for p in catalog['plugins']]
+          assert len(online_ids)==len(online_expected) and set(online_ids)==online_expected
           for plugin in catalog['plugins']:
            artifact=plugin['packages']['arm64-v8a']; name=artifact['url'].rsplit('/',1)[1]; data=(root/'packages'/name).read_bytes()
            assert len(data)==artifact['size'] and hashlib.sha256(data).hexdigest()==artifact['sha256']
@@ -32,5 +34,5 @@ jobs:
              assert hashlib.sha256(z.read(file)).hexdigest()==part['sha256']
             assert not any(Path(n).suffix in {'.cpp','.h','.java','.kt','.py'} for n in z.namelist())
           assert seen==expected
-          print('PASS 7 finished plugin packages, manifests and exact reader/driver checksums')
+          print('PASS 5 online plugins and 7 archived packages, manifests and exact reader/driver checksums')
           PY
