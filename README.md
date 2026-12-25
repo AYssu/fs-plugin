@@ -6,11 +6,12 @@ FastScan / SGG 的读写插件成品分发。这里提供可使用的成品，�
 
 | 插件 | 读写方式 | 配套驱动 | 说明 |
 | --- | --- | --- | --- |
-| FastScan KPM | 普通 / Safe / Fast | FastScan KPM 模块 | 按设备内核安装兼容模块 |
+| FastScan KPM | 普通 / Safe / Fast | FastScan KPM 模块 | 最低支持 KernelPatch 0.13.3，按设备内核安装兼容模块 |
 | RT Hook | 内核 | RT-hook_hook1.2优化兼容.zip | 最新版，采用 hookioctl，推荐使用 |
 | dit | 内核 | dit驱动(138).zip | ditPro KPM / dits KO |
 | TwT | 内核 | TwT-Driver.zip | 配套 1.57 加载器 |
 | Paradise | 内核 | Paradise-Driver.zip | Paradise 配套加载器 |
+| KMA | 内核 | KMA-Driver.zip（KPM） | 仅适配 6.12.619、ARM64、4 KiB 页；不提供 Safe、Fast |
 
 每套成品包都包含自己的读写 SO、配套驱动和使用说明，文件不会混用。除 FastScan KPM 外，配套驱动均只保存到本地，按设备内核说明手动安装。加载器保留原始文件，放在对应的驱动 ZIP 内；软件不会自动运行它们。
 
@@ -31,6 +32,7 @@ FastScan / SGG 的读写插件成品分发。这里提供可使用的成品，�
 - **FastScan-KPM**：三种读写 SO + KPM 模块。
 - **RT-Hook**：最新版读写 SO + 1.2 配套 ZIP。
 - **dit / TwT / Paradise**：各自的读写 SO + 配套驱动 ZIP。
+- **KMA**：内核读写 SO + KMA 6.12.619 KPM。
 
 上述插件提供 ARM64 读写接口，不提供触摸、陀螺仪或其他驱动扩展能力。驱动是否可加载、能否读写，以设备内核和实际测试为准。
 

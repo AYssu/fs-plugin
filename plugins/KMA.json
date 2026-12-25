@@ -1,0 +1,18 @@
+{
+  "id": "kma-reader",
+  "name": "KMA",
+  "version": "1.0.0",
+  "summary": "仅适配 KMA 6.12.619、ARM64 和 4 KiB 页。安装后在插件设置中保存配套驱动 ZIP，加载兼容 KPM 后应用插件。提供内核读写，不提供 Safe、Fast，不自动回退。",
+  "variants": [
+    {
+      "id": "reader",
+      "name": "内核",
+      "file": "lib/arm64-v8a/libkma.so",
+      "sha256": "551c07b783dc633fce15e17e13df20a7b04770294d818e053785fa532dd3143d"
+    }
+  ],
+  "driver": {
+    "file": "driver/KMA-Driver.zip",
+    "sha256": "44fd50cd1ed7c1c01c1b323731a1d7c89285d59efd74154dddb6ff15fa476d88"
+  }
+}
